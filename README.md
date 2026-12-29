@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة beanie للغة APL
 
 ODM لـ MongoDB. كلمات عربية للغة APL تلف حزمة Python الحقيقية `beanie`.
